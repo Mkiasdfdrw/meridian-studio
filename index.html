@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MERIDIAN · Web and automation studio, Riyadh</title>
+<meta name="description" content="MERIDIAN is a concept layout for an Arabic-first web studio. Fictional clients and figures; the design is the deliverable.">
+<meta name="theme-color" content="#0f0e0c">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%230f0e0c'/%3E%3Cpath%20d='M8%2024V8l16%2016V8'%20stroke='%23c2a06a'%20stroke-width='2'%20fill='none'/%3E%3C/svg%3E">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('meridian.lang');
+      if (saved === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+        document.documentElement.setAttribute('data-lang', 'ar');
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main"><span data-en="Skip to content" data-ar="تجاوز إلى المحتوى">Skip to content</span></a>
+
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="MERIDIAN, home">
+      <span class="brand-latin">MERIDIAN</span>
+      <span class="brand-arabic" lang="ar" dir="rtl">خط الزوال</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work"><span data-en="Work" data-ar="أعمالنا">Work</span></a>
+      <a href="#scope"><span data-en="Scope &amp; ROI" data-ar="النطاق والعائد">Scope &amp; ROI</span></a>
+      <a href="#process"><span data-en="Process" data-ar="طريقة العمل">Process</span></a>
+      <a href="#contact"><span data-en="Contact" data-ar="تواصل">Contact</span></a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="lang-btn" id="langToggle" type="button" aria-label="Switch to Arabic" data-en-aria="Switch to Arabic" data-ar-aria="التبديل إلى الإنجليزية">
+        <span id="langLabel" lang="ar" dir="rtl">العربية</span>
+      </button>
+      <a class="btn btn-ghost btn-sm nav-cta" href="#scope"><span data-en="What does it cost?" data-ar="كم يكلّف؟">What does it cost?</span></a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu">
+        <span class="burger-box" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#work"><span data-en="Work" data-ar="أعمالنا">Work</span></a>
+    <a href="#scope"><span data-en="Scope &amp; ROI" data-ar="النطاق والعائد">Scope &amp; ROI</span></a>
+    <a href="#process"><span data-en="Process" data-ar="طريقة العمل">Process</span></a>
+    <a href="#contact"><span data-en="Contact" data-ar="تواصل">Contact</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+        <p class="eyebrow" data-en="Riyadh · Al Malqa · Est. 2021" data-ar="الرياض · الملقا · تأسست 2021">Riyadh · Al Malqa · Est. 2021</p>
+
+        <h1 class="display">
+          <span data-en="The shortest line between a visitor and a" data-ar="أقصر خطّ بين الزائر">The shortest line between a visitor and a</span><span class="accent" data-en=" customer" data-ar=" والعميل"> customer</span><span data-en="." data-ar=".">.</span>
+        </h1>
+
+        <p class="lede" data-en="MERIDIAN is a four-person design and automation studio. We build Arabic-first websites for Riyadh companies in six weeks, and we tell you what the site should return before we invoice you." data-ar="خط الزوال استوديو تصميم وأتمتة، فريقنا أربعة أشخاص. نبني مواقع عربية أولاً لشركات الرياض في ستة أسابيع، ونحدد لك العائد المتوقع من الموقع قبل أن نرسل الفاتورة.">MERIDIAN is a four-person design and automation studio. We build Arabic-first websites for Riyadh companies in six weeks, and we tell you what the site should return before we invoice you.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#scope"><span data-en="Price your build" data-ar="احسب تكلفة مشروعك">Price your build</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-quiet" href="#work"><span data-en="See three builds" data-ar="شاهد ثلاثة أعمال">See three builds</span></a>
+        </div>
+      </div>
+
+      <aside class="hero-aside">
+        <p class="aside-note" data-en="No account managers. You talk to the person writing the CSS." data-ar="بدون مديري حسابات. تتكلم مباشرة مع من يكتب كود الواجهة.">No account managers. You talk to the person writing the CSS.</p>
+        <dl class="facts">
+          <div class="fact">
+            <dt data-en="Team" data-ar="الفريق">Team</dt>
+            <dd data-en="4 people, one room in Al Malqa" data-ar="أربعة أشخاص، غرفة واحدة في الملقا">4 people, one room in Al Malqa</dd>
+          </div>
+          <div class="fact">
+            <dt data-en="Median build" data-ar="متوسط مدة التنفيذ">Median build</dt>
+            <dd data-en="6 weeks, fixed price" data-ar="ستة أسابيع، بسعر ثابت">6 weeks, fixed price</dd>
+          </div>
+          <div class="fact">
+            <dt data-en="Engagements" data-ar="نطاق المشاريع">Engagements</dt>
+            <dd class="num" data-en="SAR 18,000 – 95,000" data-ar="18,000 – 95,000 ريال">SAR 18,000 – 95,000</dd>
+          </div>
+        </dl>
+        <p class="slots"><span class="dot" aria-hidden="true"></span><span data-en="Concept demo — sample layout, fictional studio, clients and figures" data-ar="نموذج تصميم — تخطيط تجريبي، استوديو وعملاء وأرقام افتراضية">Concept demo — sample layout, fictional studio, clients and figures</span></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───────────────────── capability strip (full-bleed) ───────────────────── -->
+  <section class="strip" aria-label="Capabilities">
+    <div class="wrap strip-inner" data-reveal>
+      <div class="strip-head">
+        <span class="folio">01 / 06</span>
+        <h2 class="strip-title" data-en="What we actually do" data-ar="ما نفعله فعلاً">What we actually do</h2>
+      </div>
+      <ol class="strip-list">
+        <li class="strip-item strip-item--lead">
+          <span class="strip-num" aria-hidden="true">01</span>
+          <h3 data-en="Design and art direction" data-ar="التصميم والتوجيه الفني">Design and art direction</h3>
+          <p data-en="Editorial layouts with Arabic and Latin type set as one system, not as a translation of the other." data-ar="تخطيطات تحريرية تُبنى فيها العربية واللاتينية كنظام واحد، لا كترجمة إحداهما عن الأخرى.">Editorial layouts with Arabic and Latin type set as one system, not as a translation of the other.</p>
+        </li>
+        <li class="strip-item">
+          <span class="strip-num" aria-hidden="true">02</span>
+          <h3 data-en="Hand-written front end" data-ar="واجهات مكتوبة يدوياً">Hand-written front end</h3>
+          <p data-en="No page builders, no plugin debt, no 4MB bundle for a five-page site." data-ar="بدون منشئات صفحات، وبدون إضافات متراكمة، وبدون حزمة بحجم 4 ميغابايت لموقع من خمس صفحات.">No page builders, no plugin debt, no 4MB bundle for a five-page site.</p>
+        </li>
+        <li class="strip-item">
+          <span class="strip-num" aria-hidden="true">03</span>
+          <h3 data-en="Automation and CRM" data-ar="الأتمتة وإدارة العملاء">Automation and CRM</h3>
+          <p data-en="Quotations, bookings and WhatsApp routed into the CRM you already pay for." data-ar="عروض الأسعار والحجوزات ورسائل واتساب تصل إلى نظام إدارة العملاء الذي تدفع ثمنه أصلاً.">Quotations, bookings and WhatsApp routed into the CRM you already pay for.</p>
+        </li>
+        <li class="strip-item">
+          <span class="strip-num" aria-hidden="true">04</span>
+          <h3 data-en="Care and retainer" data-ar="الرعاية بعد الإطلاق">Care and retainer</h3>
+          <p data-en="A named engineer, edits inside one working day, uptime watched from Riyadh." data-ar="مهندس تعرف اسمه، وتعديلات خلال يوم عمل، ومتابعة تشغيل من الرياض.">A named engineer, edits inside one working day, uptime watched from Riyadh.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── selected work ───────────────────────── -->
+  <section class="work" id="work" aria-labelledby="workTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="folio">02 / 06</span>
+        <h2 class="sec-title" id="workTitle" data-en="Three problems, three shapes" data-ar="ثلاث مشكلات، ثلاثة حلول">Three problems, three shapes</h2>
+        <p class="sec-lede" data-en="A roastery losing its evening rush, a freight desk quoting by hand, a joinery workshop with sixty unphotographed projects. The answers differ because the problems were not the same shape." data-ar="محمصة تخسر ذروة المساء، ومكتب شحن يسعّر يدوياً، وورشة نجارة عندها ستون مشروعاً بلا صور. اختلفت الحلول لأن المشكلات نفسها مختلفة.">A roastery losing its evening rush, a freight desk quoting by hand, a joinery workshop with sixty unphotographed projects. The answers differ because the problems were not the same shape.</p>
+      </header>
+    </div>
+
+    <div class="rail-band">
+      <div class="wrap rail-inner">
+        <span class="rail-kicker" data-en="Selected work" data-ar="أعمال مختارة">Selected work</span>
+        <span class="rail-meta" data-en="Riyadh · 2024 to 2026" data-ar="الرياض · 2024 إلى 2026">Riyadh · 2024 to 2026</span>
+        <span class="rail-count" aria-hidden="true">03</span>
+      </div>
+    </div>
+
+    <div class="wrap work-list">
+        <article class="case case--a" data-reveal>
+          <div class="case-media">
+            <div class="plate plate--nakhla" aria-hidden="true">
+              <span class="plate-tag" data-en="Specimen 01" data-ar="نموذج 01">Specimen 01</span>
+              <span class="plate-mark" lang="ar" dir="rtl">نخلة</span>
+              <span class="plate-latin">NAKHLA</span>
+              <span class="plate-rule"></span>
+              <span class="plate-foot" data-en="Roastery · Hittin, Riyadh · 2019" data-ar="محمصة · حطين، الرياض · 2019">Roastery · Hittin, Riyadh · 2019</span>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="case-meta" data-en="Specialty coffee · 4 branches · 2025" data-ar="قهوة مختصة · أربعة فروع · 2025">Specialty coffee · 4 branches · 2025</p>
+            <h3 class="case-title" data-en="A roastery that sells beans at 2am" data-ar="محمصة تبيع حبوبها الساعة الثانية صباحاً">A roastery that sells beans at 2am</h3>
+            <p class="case-summary" data-en="Every evening order arrived as an Instagram DM and two staff answered them by hand. We put the reservation and the bag of beans into a single checkout." data-ar="كل طلب في المساء كان يوصل كرسالة إنستغرام، ويجاوب عليه موظفان يدوياً. وجمعنا الحجز وكيس البن في عملية شراء واحدة.">Every evening order arrived as an Instagram DM and two staff answered them by hand. We put the reservation and the bag of beans into a single checkout.</p>
+            <ul class="case-metrics">
+              <li class="metric"><b dir="ltr">+41%</b><span data-en="reservations" data-ar="في الحجوزات">reservations</span></li>
+              <li class="metric"><b dir="ltr">1.2s</b><span data-en="LCP on 4G" data-ar="زمن LCP على 4G">LCP on 4G</span></li>
+              <li class="metric"><b dir="ltr">3.1×</b><span data-en="direct orders" data-ar="في الطلبات المباشرة">direct orders</span></li>
+            </ul>
+            <button class="case-link" type="button" data-case="nakhla">
+              <span data-en="Read the case" data-ar="اقرأ الحالة">Read the case</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="case case--b" data-reveal>
+          <div class="case-media">
+            <div class="plate plate--ruwad" aria-hidden="true">
+              <span class="plate-tag" data-en="Specimen 02" data-ar="نموذج 02">Specimen 02</span>
+              <span class="plate-mark" lang="ar" dir="rtl">روّاد</span>
+              <span class="plate-latin">RUWAD</span>
+              <span class="plate-rule"></span>
+              <span class="plate-foot" data-en="Freight · Riyadh and Dammam · 2024" data-ar="شحن · الرياض والدمام · 2024">Freight · Riyadh and Dammam · 2024</span>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="case-meta" data-en="B2B freight · Riyadh and Dammam · 2024" data-ar="شحن تجاري · الرياض والدمام · 2024">B2B freight · Riyadh and Dammam · 2024</p>
+            <h3 class="case-title" data-en="Nine days to send a quote" data-ar="تسعة أيام لإرسال عرض سعر">Nine days to send a quote</h3>
+            <p class="case-summary" data-en="Ruwad quoted from a spreadsheet and typed the same shipment three times before a contract existed. The quote now writes itself into their CRM." data-ar="كانت روّاد تسعّر من جدول بيانات، وتكتب الشحنة نفسها ثلاث مرات قبل وجود العقد. اليوم يُكتب عرض السعر مباشرة في نظام إدارة العملاء.">Ruwad quoted from a spreadsheet and typed the same shipment three times before a contract existed. The quote now writes itself into their CRM.</p>
+            <ul class="case-metrics">
+              <li class="metric"><b dir="ltr">9d → 36h</b><span data-en="quote to contract" data-ar="من العرض إلى العقد">quote to contract</span></li>
+              <li class="metric"><b dir="ltr">240</b><span data-en="quotes a month" data-ar="عرضاً شهرياً">quotes a month</span></li>
+              <li class="metric"><b dir="ltr">0</b><span data-en="manual re-entry" data-ar="إدخال يدوي مكرر">manual re-entry</span></li>
+            </ul>
+            <button class="case-link" type="button" data-case="ruwad">
+              <span data-en="Read the case" data-ar="اقرأ الحالة">Read the case</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="case case--c" data-reveal>
+          <div class="case-body">
+            <p class="case-meta" data-en="Interiors and joinery · Al Malqa showroom · 2026" data-ar="تصميم داخلي ونجارة · معرض الملقا · 2026">Interiors and joinery · Al Malqa showroom · 2026</p>
+            <h3 class="case-title case-title--wide" data-en="A showroom that can be visited before it is visited" data-ar="معرض يمكن زيارته قبل الزيارة">A showroom that can be visited before it is visited</h3>
+            <p class="case-summary" data-en="Sixty finished projects lived on three phones and one hard drive. We built a project index with room and material filters, and wrote every caption in Arabic first." data-ar="ستون مشروعاً منجزاً كانت موزعة على ثلاثة هواتف وقرص صلب واحد. بنينا فهرس مشاريع بفلاتر للغرف والمواد، وكتبنا كل تعليق بالعربية أولاً.">Sixty finished projects lived on three phones and one hard drive. We built a project index with room and material filters, and wrote every caption in Arabic first.</p>
+            <ul class="case-metrics case-metrics--wide">
+              <li class="metric metric--lg"><b dir="ltr">4.2×</b><span data-en="qualified showroom visits" data-ar="في زيارات المعرض المؤهلة">qualified showroom visits</span></li>
+              <li class="metric"><b dir="ltr">68%</b><span data-en="of enquiries in Arabic" data-ar="من الاستفسارات بالعربية">of enquiries in Arabic</span></li>
+              <li class="metric"><b dir="ltr">2.4×</b><span data-en="time on page" data-ar="في متوسط مدة البقاء بالصفحة">time on page</span></li>
+            </ul>
+            <button class="case-link" type="button" data-case="qamar">
+              <span data-en="Read the case" data-ar="اقرأ الحالة">Read the case</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+          <div class="case-media case-media--wide">
+            <div class="plate plate--qamar" aria-hidden="true">
+              <span class="plate-tag" data-en="Specimen 03" data-ar="نموذج 03">Specimen 03</span>
+              <span class="plate-mark" lang="ar" dir="rtl">دار القمر</span>
+              <span class="plate-latin">DAR AL QAMAR</span>
+              <span class="plate-foot" data-en="Joinery · 214 photographs · 2026" data-ar="نجارة · 214 صورة · 2026">Joinery · 214 photographs · 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <p class="work-foot">
+          <span data-en="Want the same shape applied to your numbers?" data-ar="تبغى نفس الفكرة مطبقة على أرقامك؟">Want the same shape applied to your numbers?</span>
+          <a href="#scope"><span data-en="Price a build like these" data-ar="احسب تكلفة مشروع مشابه">Price a build like these</span><span class="arrow" aria-hidden="true">→</span></a>
+        </p>
+      </div>
+  </section>
+
+  <!-- ───────────────────── scope and ROI calculator ───────────────────── -->
+  <section class="calc" id="scope" aria-labelledby="calcTitle" data-reveal>
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="folio">03 / 06</span>
+        <h2 class="sec-title" id="calcTitle" data-en="Scope, price, return" data-ar="النطاق، السعر، العائد">Scope, price, return</h2>
+        <p class="sec-lede" data-en="Set the scope and read the range we would put in a proposal, then the months before it pays for itself. It is the same model we use on the first call." data-ar="حدّد النطاق لتعرف الفئة السعرية التي سنضعها في العرض، ثم عدد الأشهر قبل أن يغطي المشروع تكلفته. هذا النموذج نفسه نستخدمه في أول مكالمة.">Set the scope and read the range we would put in a proposal, then the months before it pays for itself. It is the same model we use on the first call.</p>
+      </header>
+
+      <div class="calc-grid">
+        <form class="calc-form" id="calcForm" novalidate>
+          <fieldset class="field">
+            <legend class="field-label" data-en="Project type" data-ar="نوع المشروع">Project type</legend>
+            <div class="seg seg--2">
+              <label class="seg-item">
+                <input type="radio" name="ptype" value="landing">
+                <span>
+                  <b data-en="Landing" data-ar="صفحة هبوط">Landing</b>
+                  <i data-en="1 campaign, 1 promise" data-ar="حملة واحدة ووعد واحد">1 campaign, 1 promise</i>
+                </span>
+              </label>
+              <label class="seg-item">
+                <input type="radio" name="ptype" value="corporate" checked>
+                <span>
+                  <b data-en="Corporate" data-ar="موقع مؤسسي">Corporate</b>
+                  <i data-en="Services, people, proof" data-ar="خدمات وفريق وأدلة">Services, people, proof</i>
+                </span>
+              </label>
+              <label class="seg-item">
+                <input type="radio" name="ptype" value="ecommerce">
+                <span>
+                  <b data-en="E-commerce" data-ar="متجر إلكتروني">E-commerce</b>
+                  <i data-en="Catalogue, cart, delivery" data-ar="كتالوج وسلة وتوصيل">Catalogue, cart, delivery</i>
+                </span>
+              </label>
+              <label class="seg-item">
+                <input type="radio" name="ptype" value="custom">
+                <span>
+                  <b data-en="Custom app" data-ar="تطبيق مخصص">Custom app</b>
+                  <i data-en="Accounts, workflow, data" data-ar="حسابات وسير عمل وبيانات">Accounts, workflow, data</i>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <div class="field-top">
+              <label class="field-label" for="pages" data-en="Pages" data-ar="عدد الصفحات">Pages</label>
+              <output class="field-out" id="pagesOut" for="pages">8</output>
+            </div>
+            <input class="range" type="range" id="pages" name="pages" min="1" max="30" step="1" value="8" aria-describedby="pagesHint">
+            <p class="field-hint" id="pagesHint" data-en="Counting the homepage, not the CMS templates." data-ar="تُحسب الصفحة الرئيسية، ولا تُحسب قوالب إدارة المحتوى.">Counting the homepage, not the CMS templates.</p>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field-label" data-en="Add-ons" data-ar="الإضافات">Add-ons</legend>
+            <div class="checks">
+              <label class="check">
+                <input type="checkbox" name="addon" value="rtl">
+                <span class="box" aria-hidden="true"></span>
+                <span class="check-text">
+                  <b data-en="Arabic RTL build" data-ar="بناء عربي من اليمين إلى اليسار">Arabic RTL build</b>
+                  <i data-en="Arabic content model, RTL type pass" data-ar="نموذج محتوى عربي وضبط اتجاه النصوص">Arabic content model, RTL type pass</i>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="addon" value="booking">
+                <span class="box" aria-hidden="true"></span>
+                <span class="check-text">
+                  <b data-en="Booking system" data-ar="نظام حجوزات">Booking system</b>
+                  <i data-en="Calendar, capacity, WhatsApp reminders" data-ar="تقويم وسعة وتنبيهات واتساب">Calendar, capacity, WhatsApp reminders</i>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="addon" value="crm">
+                <span class="box" aria-hidden="true"></span>
+                <span class="check-text">
+                  <b data-en="Automation and CRM" data-ar="أتمتة وإدارة عملاء">Automation and CRM</b>
+                  <i data-en="Quotes, pipelines, one inbox" data-ar="عروض ومسارات وصندوق وارد واحد">Quotes, pipelines, one inbox</i>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="addon" value="seo">
+                <span class="box" aria-hidden="true"></span>
+                <span class="check-text">
+                  <b data-en="Search groundwork" data-ar="تأسيس محركات البحث">Search groundwork</b>
+                  <i data-en="Arabic and English keywords, schema" data-ar="كلمات عربية وإنجليزية وبيانات منظمة">Arabic and English keywords, schema</i>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field field--last">
+            <legend class="field-label" data-en="Timeline" data-ar="الجدول الزمني">Timeline</legend>
+            <div class="seg seg--2 seg--tight">
+              <label class="seg-item">
+                <input type="radio" name="timeline" value="standard" checked>
+                <span><b data-en="Standard" data-ar="عادي">Standard</b><i data-en="The six-week shape" data-ar="على وتيرة الستة أسابيع">The six-week shape</i></span>
+              </label>
+              <label class="seg-item">
+                <input type="radio" name="timeline" value="rush">
+                <span><b data-en="Rush" data-ar="مستعجل">Rush</b><i data-en="Two thirds of the time, +35%" data-ar="ثلثا المدة، بزيادة 35%">Two thirds of the time, +35%</i></span>
+              </label>
+            </div>
+            <button class="reset" type="button" id="calcReset"><span data-en="Reset to the default scope" data-ar="إرجاع الإعدادات للنطاق الافتراضي">Reset to the default scope</span></button>
+          </fieldset>
+        </form>
+
+        <div class="calc-results">
+          <div class="result-head" aria-live="polite" aria-atomic="true">
+            <p class="result-label" data-en="Estimated investment" data-ar="الاستثمار التقديري">Estimated investment</p>
+            <p class="result-price"><span class="sar">SAR</span> <span class="num" id="priceRange">37,000 – 44,000</span></p>
+            <p class="result-weeks"><span data-en="Delivered in" data-ar="يُسلَّم في">Delivered in</span> <output class="num" id="weeksOut">5.5</output> <span data-en="weeks" data-ar="أسابيع">weeks</span><span class="result-note" id="timelineNote" data-en="on a standard timeline" data-ar="بجدول عادي">on a standard timeline</span></p>
+          </div>
+
+          <div class="breakdown-block">
+            <h3 class="block-h" data-en="How the number is built" data-ar="كيف يتكوّن الرقم">How the number is built</h3>
+            <dl class="breakdown" id="breakdown"></dl>
+            <p class="band-note" id="bandNote" hidden></p>
+          </div>
+
+          <div class="value-panel">
+            <h3 class="block-h" data-en="What it should return" data-ar="ما يجب أن يعود به">What it should return</h3>
+            <p class="value-note" data-en="Modelled at a 20% close rate, the conservative end. Replace the sale value with yours." data-ar="محسوب على نسبة إتمام 20%، وهي الحد الأكثر تحفظاً. غيّر قيمة البيع بقيمتك.">Modelled at a 20% close rate, the conservative end. Replace the sale value with yours.</p>
+            <div class="value-grid">
+              <div class="vstat">
+                <b class="num" id="enqOut">14</b>
+                <span data-en="extra enquiries a month" data-ar="استفساراً إضافياً شهرياً">extra enquiries a month</span>
+              </div>
+              <div class="vstat">
+                <b class="num" id="liftOut">SAR 7,840</b>
+                <span data-en="revenue a month" data-ar="إيرادات شهرياً">revenue a month</span>
+              </div>
+              <div class="vstat vstat--pay">
+                <b class="num" id="paybackOut">5.2</b>
+                <span data-en="months to pay back" data-ar="شهراً لاسترداد التكلفة">months to pay back</span>
+              </div>
+            </div>
+
+            <div class="aov">
+              <div class="field-top">
+                <label class="field-label" for="aov" data-en="Average value of a sale" data-ar="متوسط قيمة البيع">Average value of a sale</label>
+                <output class="field-out" id="aovOut" for="aov">SAR 2,800</output>
+              </div>
+              <input class="range" type="range" id="aov" name="aov" min="150" max="6000" step="50" value="2800">
+              <div class="meter" aria-hidden="true"><i id="paybackMeter"></i></div>
+              <p class="meter-legend"><span data-en="Payback bar against a 12-month reference." data-ar="شريط الاسترداد مقارنةً بمرجع 12 شهراً.">Payback bar against a 12-month reference.</span></p>
+            </div>
+          </div>
+
+          <div class="calc-cta">
+            <a class="btn btn-solid btn-block" id="waBtn" href="https://wa.me/966500000000" target="_blank" rel="noopener">
+              <span data-en="Get this in writing" data-ar="اطلب هذا مكتوباً">Get this in writing</span><span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <p class="fine" data-en="Opens WhatsApp with this scope already typed. No form, no CRM sequence." data-ar="يفتح واتساب وفيه النطاق مكتوباً. بدون نماذج وبدون رسائل متابعة آلية.">Opens WhatsApp with this scope already typed. No form, no CRM sequence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── process ───────────────────────── -->
+  <section class="process" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <header class="sec-head sec-head--process" data-reveal>
+        <span class="folio">04 / 06</span>
+        <span class="process-num" aria-hidden="true">06</span>
+        <h2 class="sec-title" id="processTitle" data-en="Six weeks, six gates" data-ar="ستة أسابيع، ست مراحل">Six weeks, six gates</h2>
+        <p class="sec-lede" data-en="No discovery phase that quietly runs to twelve weeks. Every gate ends with something you can open in a browser or send to your board." data-ar="بدون مرحلة استكشاف تمتد إلى اثني عشر أسبوعاً. كل مرحلة تنتهي بشيء تفتحه في المتصفح أو ترسله لفريقك.">No discovery phase that quietly runs to twelve weeks. Every gate ends with something you can open in a browser or send to your board.</p>
+      </header>
+
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-week" data-en="Week 01" data-ar="الأسبوع 01">Week 01</span>
+          <div class="tl-body">
+            <h3 data-en="Discovery and content audit" data-ar="الاستكشاف ومراجعة المحتوى">Discovery and content audit</h3>
+            <p data-en="Two workshops: one on the business, one on the Arabic and English copy you already own." data-ar="ورشتان: واحدة عن العمل، وواحدة عن النصوص العربية والإنجليزية الموجودة عندك.">Two workshops: one on the business, one on the Arabic and English copy you already own.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: brief signed" data-ar="البوابة: توقيع الموجز">Gate: brief signed</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-week" data-en="Week 02" data-ar="الأسبوع 02">Week 02</span>
+          <div class="tl-body">
+            <h3 data-en="Structure" data-ar="الهيكل">Structure</h3>
+            <p data-en="Sitemap, wireframes and a copy skeleton. You approve the shape before anyone designs a pixel." data-ar="خريطة الموقع والمخططات الأولية وهيكل النصوص. توافق على الهيكل قبل أن نرسم أي عنصر.">Sitemap, wireframes and a copy skeleton. You approve the shape before anyone designs a pixel.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: sitemap approved" data-ar="البوابة: اعتماد خريطة الموقع">Gate: sitemap approved</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-week" data-en="Week 03" data-ar="الأسبوع 03">Week 03</span>
+          <div class="tl-body">
+            <h3 data-en="Art direction" data-ar="الإدارة الفنية">Art direction</h3>
+            <p data-en="Type, palette and one page designed and built in full. You judge the real thing, not a mockup." data-ar="الخطوط والألوان وصفحة واحدة مصممة ومبنية بالكامل. تحكم على النتيجة الحقيقية لا على نموذج.">Type, palette and one page designed and built in full. You judge the real thing, not a mockup.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: one page signed off" data-ar="البوابة: اعتماد صفحة واحدة">Gate: one page signed off</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-week" data-en="Week 04" data-ar="الأسبوع 04">Week 04</span>
+          <div class="tl-body">
+            <h3 data-en="Build" data-ar="البناء">Build</h3>
+            <p data-en="The front end, the CMS and the forms. A staging link updated every evening at 7pm." data-ar="الواجهة وإدارة المحتوى والنماذج. رابط تجريبي يُحدَّث كل مساء الساعة السابعة.">The front end, the CMS and the forms. A staging link updated every evening at 7pm.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: CMS filled" data-ar="البوابة: تعبئة إدارة المحتوى">Gate: CMS filled</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-week" data-en="Week 05" data-ar="الأسبوع 05">Week 05</span>
+          <div class="tl-body">
+            <h3 data-en="Content and Arabic review" data-ar="المحتوى والمراجعة العربية">Content and Arabic review</h3>
+            <p data-en="A native read-through, an RTL pass, and a performance budget held on a throttled 4G connection." data-ar="مراجعة لغوية من متحدث أصلي، وضبط الاتجاه من اليمين إلى اليسار، وحد أداء على شبكة 4G.">A native read-through, an RTL pass, and a performance budget held on a throttled 4G connection.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: copy signed in both languages" data-ar="البوابة: اعتماد النص باللغتين">Gate: copy signed in both languages</span>
+        </li>
+        <li class="tl-item tl-item--last">
+          <span class="tl-week" data-en="Week 06" data-ar="الأسبوع 06">Week 06</span>
+          <div class="tl-body">
+            <h3 data-en="Launch" data-ar="الإطلاق">Launch</h3>
+            <p data-en="Redirects, analytics, a 40-minute Loom for your team, and thirty days of fixes at no charge." data-ar="إعادة التوجيه والتحليلات وفيديو شرح مدته 40 دقيقة لفريقك، وثلاثون يوماً من الإصلاحات مجاناً.">Redirects, analytics, a 40-minute Loom for your team, and thirty days of fixes at no charge.</p>
+          </div>
+          <span class="tl-gate" data-en="Gate: live" data-ar="البوابة: الإطلاق">Gate: live</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── proof ───────────────────────── -->
+  <section class="proof" aria-labelledby="proofTitle">
+    <div class="wrap proof-grid">
+      <div class="proof-main">
+        <span class="folio">05 / 06</span>
+        <h2 class="sec-title" id="proofTitle" data-en="Numbers we can defend" data-ar="أرقام ندافع عنها">Numbers we can defend</h2>
+        <dl class="stats">
+          <div class="stat">
+            <dt data-en="Sites shipped since 2021" data-ar="موقعاً أطلقناه منذ 2021">Sites shipped since 2021</dt>
+            <dd class="num">38</dd>
+          </div>
+          <div class="stat">
+            <dt data-en="Median LCP on 4G" data-ar="متوسط LCP على 4G">Median LCP on 4G</dt>
+            <dd class="num">1.2s</dd>
+          </div>
+          <div class="stat">
+            <dt data-en="Median build, brief to live" data-ar="متوسط مدة التنفيذ من الموجز إلى الإطلاق">Median build, brief to live</dt>
+            <dd class="num">6</dd>
+          </div>
+          <div class="stat">
+            <dt data-en="People, no subcontractors" data-ar="أشخاص، بدون مقاولين من الباطن">People, no subcontractors</dt>
+            <dd class="num">4</dd>
+          </div>
+        </dl>
+      </div>
+      <blockquote class="quote">
+        <p data-en="They rewrote our quotation flow before they touched a typeface. That is the only reason we signed." data-ar="أعادوا بناء مسار عروض الأسعار عندنا قبل أن يبدأ التصميم. وهذا وحده جعلنا نوقّع.">They rewrote our quotation flow before they touched a typeface. That is the only reason we signed.</p>
+        <footer>
+          <cite data-en="Faisal Al-Otaibi, Operations, Ruwad Logistics" data-ar="فيصل العتيبي، العمليات، روّاد للخدمات اللوجستية">Faisal Al-Otaibi, Operations, Ruwad Logistics</cite>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── contact ───────────────────────── -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-grid">
+      <div class="contact-main">
+        <span class="folio">06 / 06</span>
+        <h2 class="sec-title" id="contactTitle" data-en="Tell us what you are building." data-ar="خبرنا وش تبني.">Tell us what you are building.</h2>
+        <p class="sec-lede" data-en="Send the brief, the site you envy, or a voice note. We answer within one working day with a range and a start date, even when the answer is no." data-ar="أرسل الموجز، أو الموقع الذي يعجبك، أو رسالة صوتية. نرد خلال يوم عمل بنطاق سعري وتاريخ بدء، حتى لو كان الجواب لا.">Send the brief, the site you envy, or a voice note. We answer within one working day with a range and a start date, even when the answer is no.</p>
+
+        <div class="contact-actions">
+          <a class="btn btn-solid" href="https://wa.me/966500000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%AE%D8%B7%20%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%84%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener">
+            <span data-en="Message on WhatsApp" data-ar="راسلنا على واتساب">Message on WhatsApp</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-quiet" href="mailto:hello@example.com"><span data-en="Email the studio" data-ar="راسل الاستوديو بالبريد">Email the studio</span></a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <dl class="cdl">
+          <div class="cd-row">
+            <dt data-en="Email" data-ar="البريد الإلكتروني">Email</dt>
+            <dd><a href="mailto:hello@example.com" dir="ltr">hello@example.com</a></dd>
+          </div>
+          <div class="cd-row">
+            <dt data-en="Phone" data-ar="الهاتف">Phone</dt>
+            <dd><a href="tel:+966500000000" dir="ltr">+966 50 000 0000</a></dd>
+          </div>
+          <div class="cd-row">
+            <dt data-en="Studio" data-ar="الاستوديو">Studio</dt>
+            <dd data-en="Al Malqa, Riyadh 13521" data-ar="الملقا، الرياض 13521">Al Malqa, Riyadh 13521</dd>
+          </div>
+          <div class="cd-row">
+            <dt data-en="Hours" data-ar="ساعات العمل">Hours</dt>
+            <dd data-en="Sunday to Thursday, 9:00 to 18:00 AST" data-ar="الأحد إلى الخميس، 9:00 إلى 18:00 بتوقيت الرياض">Sunday to Thursday, 9:00 to 18:00 AST</dd>
+          </div>
+        </dl>
+        <p class="cd-note" data-en="Visits by appointment. The lift needs a key after 17:00." data-ar="الزيارات بموعد مسبق. المصعد يحتاج مفتاح بعد الخامسة مساءً.">Visits by appointment. The lift needs a key after 17:00.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="brand-latin">MERIDIAN</span>
+      <span class="brand-arabic" lang="ar" dir="rtl">خط الزوال</span>
+      <p data-en="Built in Al Malqa, Riyadh." data-ar="بُني في الملقا، الرياض.">Built in Al Malqa, Riyadh.</p>
+      <p data-en="Concept demo. Fictional studio, clients and figures." data-ar="نموذج تصميم. استوديو وعملاء وأرقام افتراضية.">Concept demo. Fictional studio, clients and figures.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#work"><span data-en="Work" data-ar="أعمالنا">Work</span></a>
+      <a href="#scope"><span data-en="Scope &amp; ROI" data-ar="النطاق والعائد">Scope &amp; ROI</span></a>
+      <a href="#process"><span data-en="Process" data-ar="طريقة العمل">Process</span></a>
+      <a href="#contact"><span data-en="Contact" data-ar="تواصل">Contact</span></a>
+    </nav>
+    <p class="foot-fine">
+      <span data-en="© 2026 MERIDIAN Studio" data-ar="© 2026 استوديو مريدين">© 2026 MERIDIAN Studio</span>
+    </p>
+  </div>
+</footer>
+
+<div class="mobar">
+  <a class="mobar-link" href="#scope"><span data-en="Price your build" data-ar="احسب تكلفتك">Price your build</span></a>
+  <a class="mobar-btn" href="https://wa.me/966500000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%AE%D8%B7%20%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%84" target="_blank" rel="noopener"><span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span></a>
+</div>
+
+<!-- case-study drawer -->
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-backdrop" data-close="1"></div>
+  <div class="drawer-panel" id="drawerPanel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-describedby="drawerSector" tabindex="-1">
+    <button class="drawer-close" id="drawerClose" type="button" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+    </button>
+    <p class="drawer-sector" id="drawerSector"></p>
+    <h2 class="drawer-title" id="drawerTitle"></h2>
+    <div class="drawer-metrics" id="drawerMetrics"></div>
+    <div class="drawer-body">
+      <h3 class="drawer-h" id="drawerChallengeH"></h3>
+      <p id="drawerChallenge"></p>
+      <h3 class="drawer-h" id="drawerApproachH"></h3>
+      <p id="drawerApproach"></p>
+    </div>
+    <dl class="drawer-meta" id="drawerMeta"></dl>
+    <a class="btn btn-solid btn-block drawer-cta" id="drawerCta" href="https://wa.me/966500000000" target="_blank" rel="noopener">
+      <span id="drawerCtaLabel"></span><span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
